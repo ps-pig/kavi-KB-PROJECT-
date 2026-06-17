@@ -1,0 +1,11 @@
+{
+  "name": "kp-knowledge-portal",
+  "version": "1.0.0",
+  "description": "KP — PDF RAG chatbot with Ollama",
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "start:backend": "cd backend && npm start",
+    "start:frontend": "cd frontend && npm start",
+    "dev:backend": "cd backend && npm run dev"
+  }
+}
